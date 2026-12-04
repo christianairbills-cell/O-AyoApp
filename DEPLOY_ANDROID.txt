@@ -1,0 +1,20 @@
+ANDROID WRAPPER QUICK START
+
+Prerequisites:
+- Node.js and npm
+- Android Studio
+- Android SDK and an installed Android platform/toolchain
+
+From this folder:
+  npm install
+  npm run build:web
+  npx cap add android
+  npx cap sync android
+  npx cap open android
+
+In Android Studio, build an APK for testing or a signed Android App Bundle for release.
+
+For later web changes, run:
+  npm run android:sync
+
+The project keeps root web files for GitHub Pages. `build:web` copies the web assets into `www/`, which Capacitor packages. This source ZIP contains the web app and wrapper configuration; the native android/ Gradle project is generated on the computer with the Android toolchain.
