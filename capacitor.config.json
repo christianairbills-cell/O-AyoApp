@@ -1,8 +1,0 @@
-{
-  "appId": "com.orientalayo.wellnessspa",
-  "appName": "O'Riental Ayo Spa",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
-}
